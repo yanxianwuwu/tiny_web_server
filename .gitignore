@@ -1,0 +1,22 @@
+#-- python虚拟环境 --#
+venv/
+tiny_server
+
+# 编译产物
+down/
+*.o
+http
+
+#-- Cloudflared 安装包 --#
+cloudflared*.deb
+
+#-- 视频资源 --#
+*.mp4
+
+
+#-- 冗余的总结 --#
+阶段总结/
+
+#-- ssh --#
+*.key
+*.pub
